@@ -259,7 +259,7 @@ export default function HomePage() {
               </p>
               <div className="mt-6 flex items-center justify-center md:justify-start gap-5">
                 <SocialLink
-                  href="https://linkedin.com/in/hafid-musolih-94aa97347/"
+                  href="https://www.linkedin.com/in/hafidmusolih/"
                   icon={Linkedin}
                   ariaLabel="LinkedIn"
                 />

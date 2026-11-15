@@ -1,8 +1,5 @@
-// --- File: app/api/chat/route.ts ---
-// Backend sekarang jauh lebih simpel, hanya memanggil Gemini.
-
 import { NextResponse } from "next/server";
-import { askGemini } from "@/utils/gemini"; // <-- Impor fungsi baru
+import { askGemini } from "@/utils/gemini";
 
 export async function POST(req: Request) {
   try {
@@ -14,7 +11,6 @@ export async function POST(req: Request) {
       );
     }
 
-    // Langsung tanya ke Gemini, yang sudah punya semua logika di dalamnya
     const answer = await askGemini(question);
 
     return NextResponse.json({ answer });

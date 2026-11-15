@@ -1,9 +1,5 @@
-// --- File: src/utils/gemini.ts ---
-// Setup final yang stabil menggunakan Gemini 1.5 Pro.
-
 const API_KEY = process.env.GEMINI_API_KEY;
 
-// Data pribadi kamu disuntikkan langsung ke dalam prompt
 const personalDataContext = `
   Nama Lengkap: Hafid Musolih
   Nama Panggilan: Hafid
@@ -31,8 +27,6 @@ export async function askGemini(question: string): Promise<string> {
     );
   }
 
-  // === KEMBALI KE ALAMAT API YANG STABIL & BENAR ===
-  // Kita pakai model 'gemini-1.5-pro-latest' yang super pintar.
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro-latest:generateContent?key=${API_KEY}`;
 
   const systemPrompt = `
@@ -62,7 +56,6 @@ export async function askGemini(question: string): Promise<string> {
     18. Kalo ditanya dan hanya ditanya "Apa itu IGGS?" jawab dengan jelasin kalo IGGS itu adalah Indonesian Gold Generation Scholarship yang merupakan beasiswa dari Forum Osis Jawa Barat (FOJB) untuk Telkom University.  	
   `;
 
-  // Payload kembali ke format yang lebih simpel
   const payload = {
     contents: [
       {
